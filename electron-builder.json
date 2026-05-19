@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.healthcare.manager",
+  "productName": "HealthCare Manager",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "mac": {
+    "category": "public.app-category.healthcare-fitness",
+    "target": ["dmg", "zip"]
+  },
+  "dmg": {
+    "title": "HealthCare Manager"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "appx",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "${productName}-${version}-${os}-${arch}.${ext}"
+  },
+  "appx": {
+    "identityName": "HealthCareManager",
+    "applicationId": "HealthCareManager",
+    "displayName": "HealthCare Manager",
+    "publisher": "CN=HealthCare Manager",
+    "publisherDisplayName": "HealthCare Manager",
+    "languages": ["en-US"],
+    "backgroundColor": "#1976d2",
+    "showNameOnTiles": true,
+    "capabilities": ["runFullTrust", "internetClient", "privateNetworkClientServer"],
+    "minVersion": "10.0.17763.0"
+  }
+}
