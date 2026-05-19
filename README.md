@@ -6,6 +6,8 @@ A health management app (React + Vite) from [Figma Make](https://www.figma.com/d
 
 **Windows downloads (.msix for PC users):** see **[WINDOWS.md](./WINDOWS.md)** — build MSIX packages others can download and install.
 
+**Git / GitHub:** see **[GITHUB.md](./GITHUB.md)** — push this project to a GitHub repository.
+
 Features:
 
 - **Dashboard** — medications, appointments, reminders overview
