@@ -1,12 +1,26 @@
+# Dependencies & builds
 node_modules
 dist
 release
-.DS_Store
-*.local
+
+# Environment & secrets (never commit real keys)
 .env
 .env.*
+!.env.example
 
-# Xcode
+# OS & editor
+.DS_Store
+Thumbs.db
+*.local
+.vscode/
+.idea/
+.cursor/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Xcode / iOS
 ios/App/build
 ios/App/DerivedData
 *.xcuserstate

@@ -1,7 +1,5 @@
 # Windows MSIX download — for PC users
 
-> **Can't find your MSIX?** Read **[FIND-MSIX.md](./FIND-MSIX.md)** first.
-
 Your app is packaged as an **MSIX** file (`.msix`) — the modern Windows install format (Microsoft Store, enterprise, and sideloading).
 
 ## File to share with Windows users

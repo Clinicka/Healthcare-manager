@@ -11,7 +11,7 @@
     "electron:dev": "concurrently -k \"npm run dev\" \"wait-on http://localhost:5173 && cross-env ELECTRON_DEV=true electron .\"",
     "electron:start": "npm run build && cross-env ELECTRON_DEV=false electron .",
     "electron:build": "npm run build && electron-builder --mac",
-    "electron:build:msix": "npm run build && electron-builder --win appx --x64 && node scripts/rename-appx-to-msix.cjs",
+    "electron:build:msix": "npm run build && electron-builder --win appx && node scripts/rename-appx-to-msix.cjs",
     "electron:build:win": "npm run electron:build:msix",
     "electron:build:win:exe": "npm run build && electron-builder --win nsis portable zip",
     "electron:build:all": "npm run build && electron-builder --mac && npm run electron:build:msix",
